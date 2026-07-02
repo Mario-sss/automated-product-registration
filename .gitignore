@@ -1,0 +1,9 @@
+# Ambientes virtuais
+.venv/
+venv/
+ENV/
+
+# Arquivos do sistema e cache
+__pycache__/
+*.pyc
+.DS_Store
